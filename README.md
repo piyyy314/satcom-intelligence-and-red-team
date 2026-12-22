@@ -1,14 +1,19 @@
-# GHOST-WATCH C2: SATCOM Intelligence & Security Audit Terminal
+<div align="center">
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-orange.svg)](LICENSE)
-[![GHOST-WATCH CI](https://github.com/baalbek313/ghost-watch-c2/actions/workflows/ci.yml/badge.svg)](https://github.com/baalbek313/ghost-watch-c2/actions/workflows/ci.yml)
-[![Node.js Version](https://img.shields.io/badge/Node.js-18.x%20%7C%2020.x-green.svg)](https://nodejs.org/)
-[![Python Version](https://img.shields.io/badge/Python-3.9%20%7C%203.10%20%7C%203.11%20%7C%203.12-blue.svg)](https://www.python.org/)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-cyan.svg)](CONTRIBUTING.md)
+# ◈ SATCOM // SIGNAL ASSURANCE LAB
 
-**GHOST-WATCH C2** is an advanced, full-stack satellite communications (SATCOM) monitoring, diagnostics, and security-hardening console. Designed for satellite network engineers, SDR enthusiasts, and security auditors, this system bridges the gap between physical-layer RF telemetry and digital-layer cybersecurity.
+**RF TELEMETRY · LINK DIAGNOSTICS · DEFENSIVE SECURITY AUDIT**
 
-The system features real-time simulated Software Defined Radio (SDR) spectrum analyzers with rolling spectrogram waterfall displays, Direct Sequence Spread Spectrum (DSSS) Low Probability of Intercept (LPI) modulators, Post-Quantum Cryptographic (PQC) validation ceremonies, sunlight-readable Daytime Field Operation mode, and an active **Cognitive AI Copilot** running server-side Gemini models to analyze telemetry anomalies and compile on-the-fly defensive playbooks.
+[![CI](https://github.com/piyyy314/satcom-intelligence-and-red-team/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/piyyy314/satcom-intelligence-and-red-team/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-16a34a.svg?style=for-the-badge)](LICENSE)
+[![Node.js 20](https://img.shields.io/badge/Node.js-20-339933.svg?style=for-the-badge&logo=nodedotjs)](https://nodejs.org/)
+[![Python 3.9–3.12](https://img.shields.io/badge/Python-3.9--3.12-3776ab.svg?style=for-the-badge&logo=python)](https://www.python.org/)
+
+*A full-stack SATCOM monitoring and security-audit workspace combining a web operations interface with a Python diagnostic toolkit.*
+
+**Engineering status:** hardware-dependent RF acquisition and simulated signal workflows are distinct; validate each capability against the actual attached equipment and test configuration.
+
+</div>
 
 ---
 
