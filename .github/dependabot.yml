@@ -1,31 +1,22 @@
 version: 2
 updates:
-  # Maintain dependencies for npm
+  # Maintain dependencies for npm. Avoid labels that are not configured in this repository.
   - package-ecosystem: "npm"
     directory: "/"
     schedule:
       interval: "weekly"
     open-pull-requests-limit: 10
-    labels:
-      - "dependencies"
-      - "javascript"
 
-  # Maintain dependencies for Python pip
+  # Maintain dependencies for Python pip.
   - package-ecosystem: "pip"
     directory: "/"
     schedule:
       interval: "weekly"
     open-pull-requests-limit: 10
-    labels:
-      - "dependencies"
-      - "python"
 
-  # Maintain dependencies for GitHub Actions
+  # Maintain dependencies for GitHub Actions.
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
       interval: "weekly"
     open-pull-requests-limit: 10
-    labels:
-      - "dependencies"
-      - "ci/cd"
